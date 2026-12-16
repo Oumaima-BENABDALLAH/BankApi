@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Customers.Api/Customers.Api.csproj" />
+  <Project Path="Customers.Tests/Customers.Tests.csproj" />
+</Solution>
